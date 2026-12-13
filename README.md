@@ -31,4 +31,4 @@ Open to remote and on-site opportunities and roles.
 ### 📚 Professional Development
 
 - TS Academy – DevOps Engineering Programme
-- ALX – Software Engineering Programme (coursework completed; reached final project stage)
+- ALX – Software Engineering Programme (System Engineering & DevOps Track)
